@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-025833-33BF-WeissteinCycleComplementOrientableGenus",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1228501142fd74c342b8e6de78429322e6633ed2004986185ce0a44829f73696",
+      "source": {
+        "revision": "f24ad853ddcf983b117e170996f4f199a20d9b57",
+        "path": "README.md",
+        "sha256": "4f72ea24b333562c3fdc328c0967a42ac27d1125b9301fcea6f4cd426990f417",
+        "authors": [
+          "Eric W. Weisstein"
+        ],
+        "locator": "OEIS A394083, revision 12, lines 3 through 6, the genus formula from order eight and the exception at ten",
+        "prior_credit": "Arthur White’s question in Dan Archdeacon’s collection gives the same ceiling with possible small exceptions. Eric W. Weisstein specified the range from eight and the exception at ten in July 2026. Gross and Alpert and later Timothy Sun treated the two triangular classes. In Open Math Agents, xor2k covers eight, ten and both triangular classes. AlbertYe2 gives twenty further orders. Together these include every order from eight through twenty-seven. The general case remains open in that project."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge3$, let $G_n$ be the simple graph on the residues modulo $n$ where two distinct vertices are adjacent if and only if their difference is neither $1$ nor $-1$ modulo $n$. Thus $G_n$ is obtained by deleting a Hamiltonian cycle from $K_n$. Let $a(n)$ be the least genus of a closed connected orientable surface in which $G_n$ embeds without crossings. Put $B(n)=\\left\\lceil\\frac{n^2-9n+12}{12}\\right\\rceil$.\n\nIs $a(10)=3$, with $a(n)=B(n)$ for every integer $n\\ge8$ other than $10$?",
+          "title": "The orientable genus of cycle complements from order eight, with an exception at ten",
+          "value": "Triangular embeddings give equality in two residue classes. The formula specifies the minimum in all remaining classes, allowing one exception."
+        },
+        "zh": {
+          "statement": "对 $n\\ge3$，设简单图 $G_n$ 的顶点为模 $n$ 的剩余类。两个不同顶点相邻当且仅当它们的差模 $n$ 既不等于 $1$ 也不等于 $-1$。这就是从完全图 $K_n$ 中删去一个哈密顿圈的所有边后得到的图。记 $a(n)$ 为能将 $G_n$ 无交叉嵌入其中的闭连通可定向曲面的最小亏格。令 $B(n)=\\left\\lceil\\frac{n^2-9n+12}{12}\\right\\rceil$。\n\n是否有 $a(10)=3$，且对所有满足 $n\\ge8$、$n\\ne10$ 的整数 $n$ 都有 $a(n)=B(n)$？",
+          "title": "八阶起圈补图的可定向亏格公式与十阶例外",
+          "value": "已知两个剩余类可以用三角嵌入达到下界。猜想给出其余各类的最小亏格，单列一个例外。"
+        }
+      }
+    }
+  }
 }
